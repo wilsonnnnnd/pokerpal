@@ -136,3 +136,7 @@ npx tsc --noEmit
 ## 安全
 
 安全问题请按 [SECURITY.md](./SECURITY.md) 的方式私下报告。
+
+## 许可证
+
+本仓库中有权授权的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第三方代码与素材保留原有条款，范围与历史版本说明见 [LICENSING.md](LICENSING.md)。

@@ -135,3 +135,7 @@ npx tsc --noEmit
 ## Security
 
 Please report security issues privately following [SECURITY.md](./SECURITY.md).
+
+## License
+
+Original material covered by this repository is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party materials retain their own terms. See [LICENSING.md](LICENSING.md) for scope and earlier-release information.

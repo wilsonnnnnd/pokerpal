@@ -1,27 +1,16 @@
-Ding Source License 1.0 — No Claude Code
-SPDX-License-Identifier: LicenseRef-Ding-No-Claude-Code-1.0
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 Copyright (c) 2026 Weimeng Ding
-
-Custom, source-available terms adapted from MITNC-1.0 by The Shop.
-This is neither the standard MIT License nor the unmodified MITNC-1.0.
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
 software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files covered by the Scope below (the "Work"),
+datasets, weights, configurations, and associated files (the "Work"),
 to deal in the Work without restriction, including without limitation
 the rights to use, copy, modify, merge, publish, distribute, sublicense,
 and/or sell copies of the Work, and to permit persons to whom the Work
 is furnished to do so, subject to the following conditions:
-
-SCOPE. This license applies only to original material in this repository
-for which the named copyright holder has the right to grant this license.
-It does not cover third-party contributions, dependencies, assets, or
-files under separate notices; their existing terms are unchanged.
-Nothing in this license withdraws rights already granted for earlier
-copies or releases under other licenses.
-The media and artwork under src/assets/ and third-party or generated scaffolding are excluded; this license makes no grant for those materials.
 
 1. NOTICE AND FLOW-DOWN.
    The above copyright notice, this permission notice, and Section 2
@@ -69,13 +58,16 @@ The media and artwork under src/assets/ and third-party or generated scaffolding
        or compute-multiplier research, safety or alignment evaluation,
        commercial products, or internal research.
 
-   (c) No pass-through and no use with Claude Code. No licensee may
-       sublicense, transfer, sell, or knowingly provide the Work or a
-       derivative of the Work to an Excluded Party. Merely hosting or
-       publishing the Work in a public repository or website does not
-       itself breach this section.
-
-       As a condition of this license, no licensee may submit, upload, or otherwise make any part of the Work available to Claude Code, or use Claude Code to access, analyze, or modify any part of the Work, whether for the licensee’s own purposes or on behalf of another party.
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
 
    (d) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
