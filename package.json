@@ -6,7 +6,9 @@
     "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "postinstall": "node scripts/patch-metro-image-size.cjs",
+    "check:dependencies": "node test/dependency-compatibility.cjs"
   },
   "expo": {
     "doctor": {
@@ -62,6 +64,18 @@
   "overrides": {
     "xcode": {
       "uuid": "^11.1.1"
-    }
+    },
+    "@grpc/grpc-js": "1.14.7",
+    "css-what": "8.1.0",
+    "glob@>=9": "15.0.9",
+    "image-size": "2.0.3",
+    "minimatch@>=7": "11.0.21",
+    "plist": "5.0.1",
+    "postcss": "8.5.35",
+    "semver@>=7 <8": "7.8.6",
+    "tar": "8.1.12"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }

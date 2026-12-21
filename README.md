@@ -30,7 +30,7 @@ If you find this project useful, please give it a star on GitHub — it helps ot
 
 ### Requirements
 
-- Node.js 18+
+- Node.js 22.12+ (Node.js 24 LTS recommended)
 - npm
 - Android Studio (Android) / Xcode (iOS, macOS required)
 
@@ -131,6 +131,14 @@ src/
 ```bash
 npx tsc --noEmit
 ```
+
+### Dependency compatibility
+
+Use Node.js 22.12 or later; Node.js 24 LTS is recommended. The security overrides in `package.json` retain Expo SDK 54 and React Native 0.81 while selecting patched transitive dependencies.
+
+`npm ci` runs a small, idempotent postinstall patch for Metro's two image readers: image paths are read into bytes before calling the patched `image-size` API. The patch checks the expected upstream code and stops installation if that code changes. If you intentionally install with `--ignore-scripts`, run `npm run postinstall` before bundling.
+
+Run `npm run check:dependencies` to check the actual Metro image readers, SVG selectors, plist handling, globbing, archive handling and Firestore initialization without connecting to a backend.
 
 ## Security
 
