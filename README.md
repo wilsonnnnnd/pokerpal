@@ -30,7 +30,7 @@ If you find this project useful, please give it a star on GitHub — it helps ot
 
 ### Requirements
 
-- Node.js 22.12+ (Node.js 24 LTS recommended)
+- Node.js 24 LTS
 - npm
 - Android Studio (Android) / Xcode (iOS, macOS required)
 
@@ -134,7 +134,7 @@ npx tsc --noEmit
 
 ### Dependency compatibility
 
-Use Node.js 22.12 or later; Node.js 24 LTS is recommended. The security overrides in `package.json` retain Expo SDK 54 and React Native 0.81 while selecting patched transitive dependencies.
+Use Node.js 24 LTS. The Node major is declared in `.nvmrc` and constrained to `24.x` in `package.json`. The security overrides in `package.json` retain Expo SDK 54 and React Native 0.81 while selecting patched transitive dependencies.
 
 `npm ci` runs a small, idempotent postinstall patch for Metro's two image readers: image paths are read into bytes before calling the patched `image-size` API. The patch checks the expected upstream code and stops installation if that code changes. If you intentionally install with `--ignore-scripts`, run `npm run postinstall` before bundling.
 

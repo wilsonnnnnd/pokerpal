@@ -31,7 +31,7 @@ English README: [README.md](./README.md)
 
 ### 环境要求
 
-- Node.js 22.12+（建议使用 Node.js 24 LTS）
+- Node.js 24 LTS
 - npm
 - Android Studio（Android）/ Xcode（iOS，需 macOS）
 
@@ -135,7 +135,7 @@ npx tsc --noEmit
 
 ### 依赖兼容性
 
-开发工具要求 Node.js 22.12 或以上，建议使用 Node.js 24 LTS。`package.json` 中的安全覆盖配置保留 Expo SDK 54 和 React Native 0.81，使用已修复漏洞的间接依赖版本。
+开发工具统一使用 Node.js 24 LTS；`.nvmrc` 指定主版本，`package.json` 约束为 `24.x`。`package.json` 中的安全覆盖配置保留 Expo SDK 54 和 React Native 0.81，使用已修复漏洞的间接依赖版本。
 
 `npm ci` 会自动运行可重复执行的安装后补丁：Metro 的两份图片读取代码先把文件路径转为字节，再调用新版 `image-size`。补丁会核对上游代码；代码结构变化时停止安装，避免静默套用。若主动使用 `--ignore-scripts` 安装，打包前需要执行 `npm run postinstall`。
 
